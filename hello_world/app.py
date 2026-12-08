@@ -36,7 +36,7 @@ def lambda_handler(event, context):
     return {
         "statusCode": 200,
         "body": json.dumps({
-            "message": "hello world, this is first lambda function built by vinay through CICD pipeline using AWS SAM",
+            "message": "hello world, this is first lambda function built by vinay through pipeline using AWS SAM",
             # "location": ip.text.replace("\n", "")
         }),
     }
